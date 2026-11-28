@@ -1,46 +1,48 @@
-## Hi there 👋
 # Hi there, I'm Mohamed Muzamil! 👋
 
-### Aspiring Android Developer | Kotlin | Jetpack Compose
+### Aspiring Android Developer | Computer Science Graduate
 
-Computer Science graduate passionate about building modern, reliable, and user-friendly Android applications. I enjoy exploring modern technologies and applying them to create practical mobile solutions.
+I'm passionate about building modern, reliable, and user-friendly Android applications. I enjoy exploring modern technologies and transforming ideas into practical mobile solutions.
 
 - 🔭 Focused on modern Android application development.
-- 🌱 Currently learning Clean Architecture, Hilt, Kotlin Coroutines & Flow, and GraphQL.
-- 📱 Interested in offline-first applications, adaptive UI, and scalable mobile architecture.
-- 🧪 Interested in application testing, debugging, and performance optimization.
-- 🎯 Always learning and working towards becoming a skilled Android Developer.
+- 🌱 Continuously learning and exploring modern development practices.
+- 📱 Interested in offline-first applications, adaptive UI, and scalable architecture.
+- 🎯 Aspiring to grow as an Android Developer and contribute to meaningful software solutions.
 
 ---
 
-## 🛠️ Skills & Technologies
+## 💻 Technical Expertise
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
-
-### Android Development
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Material%20Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
-  <img src="https://img.shields.io/badge/Room-59666C?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
-
-### Architecture & Development Concepts
-<p>
   <img src="https://img.shields.io/badge/Clean%20Architecture-34495E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MVVM-6C3483?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Offline--First-2E86C1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Room-59666C?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/LiteRT-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Debugging-E67E22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Adaptive%20Design-3498DB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/UML%20Design-566573?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wireframing-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-### Tools & Version Control
-<p>
+---
+
+## 🧰 Tools & Platforms
+
+<p align="center">
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/DB%20Browser-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
@@ -48,22 +50,20 @@ Computer Science graduate passionate about building modern, reliable, and user-f
 ---
 
 ## 🌱 Currently Learning
-<p>
-  <img src="https://img.shields.io/badge/Hilt-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
-</p>
 
-- Dependency Injection
+I'm expanding my knowledge of modern Android development to build more maintainable, scalable, and production-ready applications.
+
+- Dependency Injection with Hilt
+- Advanced Kotlin Coroutines and Flow
+- GraphQL and modern API integration
 - Background Processing with WorkManager
 - Android Testing and Performance Optimization
-- Adaptive UI and Modern Android Development Practices
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p>
+<p align="center">
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -72,8 +72,6 @@ Computer Science graduate passionate about building modern, reliable, and user-f
   </a>
 </p>
 
----
-
-⭐ *Keep learning. Keep building. Keep growing.*
-
-<img width="160" height="320" alt="Screenshot_20261109_031753" src="https://github.com/user-attachments/assets/488b542a-67f2-4f17-9b9a-11b236e20b5e" />
+<p align="center">
+  <i>Keep learning. Keep building. Keep growing. 🚀</i>
+</p>
