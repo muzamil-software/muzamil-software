@@ -28,8 +28,6 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
   <img src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Debugging-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
-
-  <img src="https://img.shields.io/badge/Adaptive%20Design-4285F4?style=for-the-badge&logo=smartphone&logoColor=white" />
   
   <img src="https://img.shields.io/badge/Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/UML%20Design-566573?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
