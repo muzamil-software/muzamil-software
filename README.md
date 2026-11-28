@@ -49,6 +49,7 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
 <p align="center">
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase%20Console-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/DB%20Browser-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Material%20Symbols-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
   <img src="https://img.shields.io/badge/Teachable%20Machine-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
