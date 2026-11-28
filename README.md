@@ -15,6 +15,7 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
   <img src="https://img.shields.io/badge/Clean%20Architecture-34495E?style=for-the-badge&logo=blueprint&logoColor=white" />
@@ -27,7 +28,7 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
   <img src="https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Debugging-E67E22?style=for-the-badge&logo=androidstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adaptive%20Design-3498DB?style=for-the-badge&logo=responsive&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adaptive%20Design-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
   <img src="https://img.shields.io/badge/Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/UML%20Design-566573?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Wireframing-8E44AD?style=for-the-badge&logo=figma&logoColor=white" />
