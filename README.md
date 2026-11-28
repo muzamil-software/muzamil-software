@@ -19,6 +19,7 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
   <img src="https://img.shields.io/badge/Clean%20Architecture-34495E?style=for-the-badge&logo=blueprint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database%20Design-5C6BC0?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Room-59666C?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/LiteRT-4285F4?style=for-the-badge&logo=tensorflow&logoColor=white" />
