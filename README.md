@@ -26,14 +26,17 @@ I'm passionate about building modern, reliable, and user-friendly Android applic
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
   
-<img src="https://img.shields.io/badge/Material%20Design-B7C9F2?style=for-the-badge&logo=materialdesign&logoColor=263B65" />
+<img src="https://img.shields.io/badge/Material%20Design-26A69A?style=for-the-badge&logo=materialdesign&logoColor=white" />
+
   
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Debugging-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
   
   <img src="https://img.shields.io/badge/Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/UML%20Design-566573?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireframing-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  
+<img src="https://img.shields.io/badge/Wireframing-E87962?style=for-the-badge&logo=figma&logoColor=white" />
+  
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
